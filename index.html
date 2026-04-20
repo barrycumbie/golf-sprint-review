@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Shortcuts Collection - Sprint Review Demo</title>
+</head>
+<body>
+    <header>
+        <h1>Keyboard Shortcuts Collection</h1>
+    </header>
+
+    <main>
+        <div id="data-info" style="display: none;">
+            <div class="data-summary">
+                <span class="record-count"><strong id="record-count">0</strong> shortcuts loaded</span>
+                <span class="data-source-type" id="data-source-type" title="">from <strong id="source-type">Unknown</strong></span>
+            </div>
+        </div>
+
+        <div id="loading">
+            <p>Loading shortcuts...</p>
+        </div>
+
+        <div id="error" style="display: none;">
+            <h3>Data Loading Issues</h3>
+            <p id="error-message"></p>
+            <button id="retry-button">Retry</button>
+        </div>
+
+        <div id="shortcuts-container" style="display: none;">
+            <!-- Shortcuts list will be populated here -->
+        </div>
+    </main>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>

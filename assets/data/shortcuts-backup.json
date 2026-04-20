@@ -1,0 +1,31 @@
+{
+  "shortcuts": [
+    {
+      "name": "Quick File Search",
+      "category": "VS Code",
+      "description": "Quickly find and open any file in your workspace by name",
+      "mac": ["Cmd", "P"],
+      "pc": ["Ctrl", "P"],
+      "author": "barrycumbie",
+      "tips": "Start typing filename - no need for full path. Use fuzzy matching!"
+    },
+    {
+      "name": "Command Palette",
+      "category": "VS Code",
+      "description": "Access all VS Code commands, settings, and extensions",
+      "mac": ["Cmd", "Shift", "P"],
+      "pc": ["Ctrl", "Shift", "P"],
+      "author": "barrycumbie", 
+      "tips": "Type keywords like 'git', 'format', or 'settings' to filter commands"
+    },
+    {
+      "name": "New Incognito Window",
+      "category": "Browser",
+      "description": "Opens a new private browsing window",
+      "mac": ["Cmd", "Shift", "N"],
+      "pc": ["Ctrl", "Shift", "N"],
+      "author": "barrycumbie",
+      "tips": "Useful for testing without cookies or login state"
+    }
+  ]
+}
